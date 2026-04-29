@@ -1,0 +1,78 @@
+[1]S. Samani, A. A. Moghaddam, M. Ye, Investigating the effect of com-
+plexity on groundwater flow modeling uncertainty, Stochastic Environ-
+mental Research and Risk Assessment (2017). doi:10.1007/s00477-017-
+1436-6.
+[2] P. D. Meyer, M. Ye, S. P. Neuman, M. L. Rockhold, K. J. Cantrell, T. J.
+Nicholson, Combined estimation of hydrogeologic conceptual model,
+parameter, and scenario uncertainty, Tech. Rep. NUREG/CR-6940,
+PNNL-16396, U.S. Nuclear Regulatory Commission, Washington, DC
+(2007).
+[3] M. J. Asher, B. F. W. Croke, A. J. Jakeman, L. J. M. Peeters, A review of
+surrogate models and their application to groundwater modeling, Water
+Resources Research 51 (2015) 5957–5973. doi:10.1002/2015WR016967.
+[4] J. Wu, X. Zeng, Review of the uncertainty analysis of groundwater nu-
+merical simulation, Chinese Science Bulletin 58 (25) (2013) 3044–3052.
+doi:10.1007/s11434-013-5950-8.
+URL https://doi.org/10.1007/s11434-013-5950-8
+[5] M. C. Kennedy, A. O’Hagan, Bayesian calibration of computer models,
+Journal of the Royal Statistical Society: Series B (Statistical Methodol-
+ogy) 63 (3) (2001) 425–464. doi:10.1111/1467-9868.00294.
+[6] T. Xu, A. J. Valocchi, A bayesian approach to improved calibration and
+prediction of groundwater models with structural error, Water Resources
+Research 51 (11) (2015) 9290–9311. doi:10.1002/2015WR017912.
+[7] M. Carlos, Y. Amin, H. Shirin, B. Ramin, A gaussian process frame-
+work for solving forward and inverse problems involving nonlinear partial
+differential equations, Computational Mechanics 75 (2024) 1213–1239.
+doi:10.1007/s00466-024-02559-0.
+URL https://doi.org/10.1007/s00466-024-02559-0
+[8] M. C. Kennedy, A. O’Hagan, Bayesian calibration of com-
+puter models, Journal of the Royal Statistical Society: Se-
+ries B (Statistical Methodology) 63 (3) (2001) 425–464.arXiv:https://rss.onlinelibrary.wiley.com/doi/pdf/10.1111/1467-
+9868.00294, doi:https://doi.org/10.1111/1467-9868.00294.
+URL https://rss.onlinelibrary.wiley.com/doi/abs/10.1111/1467-9868.00294
+[9] T. Cui, D. Pagendam, M. Gilfedder, Gaussian process machine learning
+and kriging for groundwater salinity interpolation, Environmental Mod-
+elling & Software 144 (2021) 105170. doi:10.1016/j.envsoft.2021.105170.
+URL https://doi.org/10.1016/j.envsoft.2021.105170
+[10] X. Yang, G. Tartakovsky, A. M. Tartakovsky, Physics information aided
+kriging using stochastic simulation models, SIAM Journal on Scientific
+Computing 43 (6) (2021) A3862–A3891. doi:10.1137/20M1331585.
+URL https://doi.org/10.1137/20M1331585
+[11] M. Reichstein, G. Camps-Valls, B. Stevens, M. Jung, J. Denzler,
+N. Carvalhais, Prabhat, Deep learning and process understanding for
+data-driven earth system science, Nature 566 (7743) (2019) 195–204.
+doi:10.1038/s41586-019-0912-1.
+URL https://doi.org/10.1038/s41586-019-0912-1
+[12] H. Tao, M. M. Hameed, H. A. Marhoon, M. K. Zounemat, S. Hed-
+dam, S. Kim, S. O. Sulaiman, M. L. Tan, Z. Sa’adi, A. D. Mehr,
+et al., Groundwater level prediction using machine learning mod-
+els: A comprehensive review, Neurocomputing 489 (2022) 271–308.
+doi:10.1016/j.neucom.2022.03.014.
+URL https://doi.org/10.1016/j.neucom.2022.03.014
+[13] R. Olaf, F. Philipp, B. Thomas, U-net: Convolutional networks for
+biomedical image segmentation (5 2015). doi:10.1007/978-3-319-24574-
+428.
+U RL
+[14] M. L. Taccari, J. Nuttall, X. Chen, H. Wang, B. Minnema,
+P. K. Jimack, Attention u-net as a surrogate model for ground-
+water prediction, Advances in Water Resources 163 (5 2022).
+doi:10.1016/j.advwatres.2022.104169.
+URL https://doi.org/10.1016/j.advwatres.2022.104169
+[15] D. Lauzon, A u-net architecture as a surrogate model combined with
+a geostatistical spectral algorithm for transient groundwater flow in-
+verse problems, Advances in Water Resources 189 (2024) 104726.doi:10.1016/j.advwatres.2024.104726.
+URL https://doi.org/10.1016/j.advwatres.2024.104726
+[16] Z. Jiang, P. Tahmasebi, Z. Mao, Deep residual u-net convolution neu-
+ral networks with autoregressive strategy for fluid flow predictions in
+large-scale geosystems, Advances in Water Resources 150 (4 2021).
+doi:10.1016/j.advwatres.2021.103878.
+URL https://doi.org/10.1016/j.advwatres.2021.103878
+[17] J. Pelzer, M. Schulte, Efficient two-stage modeling of heat plume interac-
+tions of geothermal heat pumps in shallow aquifers using convolutional
+neural networks, Geoenergy Science and Engineering 237 (2024) 212788.
+doi:10.1016/j.geoen.2024.212788.
+URL https://doi.org/10.1016/j.geoen.2024.212788
+[18] L. Liu, M. Prodanović, M. J. Pyrcz, Impact of geostatistical nonsta-
+tionarity on convolutional neural network predictions, Computational
+Geosciences 27 (2023) 35–44. doi:10.1007/s10596-022-10181-3.
+URL https://doi.org/10.1007/s10596-022-10181-
